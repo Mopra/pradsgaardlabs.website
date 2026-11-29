@@ -1,6 +1,6 @@
 # Pradsgaard Labs
 
-> Pradsgaard Labs is a small software studio in Denmark, founded by Morten Pradsgaard. Legal name: Pradsgaard Labs EMV, CVR DK46156153. It builds and runs three products: exit1, Day3 and nvoke.
+> Pradsgaard Labs is the independent lab of Morten Pradsgaard: a place to build, learn and disrupt, especially with AI. Legal name: Pradsgaard Labs EMV, CVR DK46156153. It builds and runs three products: exit1, Day3 and nvoke.
 
 ## Products
 
