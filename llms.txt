@@ -1,0 +1,16 @@
+# Pradsgaard Labs
+
+> Pradsgaard Labs is a small software studio in Denmark, founded by Morten Pradsgaard. Legal name: Pradsgaard Labs EMV, CVR DK46156153. It builds and runs three products: exit1, Day3 and nvoke.
+
+## Products
+
+- [exit1](https://exit1.dev): uptime monitoring for websites, APIs and servers. Source: https://github.com/Mopra/exit1.dev
+- [Day3](https://day3.app): marketing and transactional email for small SaaS teams, billed by sends. Source: https://github.com/Mopra/day3.app
+- [nvoke](https://nvoke.run): a lead finder for companies and the contact details they publish on their own websites. Source: https://github.com/Mopra/nvoke.run
+
+## Company
+
+- Website: https://pradsgaardlabs.com/
+- Founder: Morten Pradsgaard (https://github.com/Mopra)
+- Country: Denmark
+- Contact: morten@pradsgaardlabs.com
