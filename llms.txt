@@ -8,6 +8,10 @@
 - [Day3](https://day3.app): marketing and transactional email for small SaaS teams, billed by sends. Source: https://github.com/Mopra/day3.app
 - [nvoke](https://nvoke.run): a lead finder for companies and the contact details they publish on their own websites. Source: https://github.com/Mopra/nvoke.run
 
+## Also by Pradsgaard Labs
+
+- [Quick Gen](https://qgn.app): instant screenshots and screen recording for Windows.
+
 ## Company
 
 - Website: https://pradsgaardlabs.com/
